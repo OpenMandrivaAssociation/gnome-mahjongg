@@ -5,11 +5,11 @@
 
 Name:		gnome-mahjongg
 Version:	51.1
-Release:	2
+Release:	3
 Summary:	GNOME Mahjongg game
 License:	GPLv2+ and CC-BY-SA
 Group:		Games/Puzzles
-URL:		https://wiki.gnome.org/Apps/Mahjongg
+URL:		https://apps.gnome.org/Mahjongg/
 Source0:	https://download.gnome.org/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 
 BuildRequires:  appstream
